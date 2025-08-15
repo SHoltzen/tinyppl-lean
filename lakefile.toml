@@ -8,3 +8,9 @@ name = "LeanTinyppl"
 [[lean_exe]]
 name = "lean-tinyppl"
 root = "Main"
+
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+rev = "main"
