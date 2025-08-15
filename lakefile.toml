@@ -1,0 +1,10 @@
+name = "lean-tinyppl"
+version = "0.1.0"
+defaultTargets = ["lean-tinyppl"]
+
+[[lean_lib]]
+name = "LeanTinyppl"
+
+[[lean_exe]]
+name = "lean-tinyppl"
+root = "Main"
